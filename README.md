@@ -68,5 +68,4 @@ Acredito na tecnologia como ferramenta de transformação e na comunicação com
 
 ---
 
-*Conectando pessoas, dados e tecnologia para transformar ideias em soluções reais.*
 
